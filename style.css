@@ -1,0 +1,322 @@
+/* ==========================
+   HEADER
+========================== */
+
+.hidden{
+    display:none;
+}
+
+.header{
+    position:relative;
+    width:100%;
+    background:#fff;
+    border-bottom:1px solid #ddd;
+}
+
+/* Barra superior */
+
+.top-bar{
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 25px;
+    border-bottom:1px solid #ddd;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:14px;
+    color:#555;
+}
+
+.top-left{
+    width:20%;
+}
+
+.top-center{
+    width:60%;
+    text-align:center;
+}
+
+.top-right{
+    width:20%;
+    display:flex;
+    justify-content:flex-end;
+    gap:20px;
+}
+
+.top-right a{
+    text-decoration:none;
+    color:#000;
+    font-size:18px;
+}
+
+/* Barra principal */
+
+.main-header{
+    display:grid;
+    grid-template-columns:70px 110px 1fr 180px;
+    align-items:center;
+    height:90px;
+    padding:0 20px;
+}
+
+.logo{
+    width:90px;
+    height:auto;
+}
+
+.main-header h1{
+    margin:0;
+    text-align:center;
+    font-family:"Black Ops One", sans-serif;
+    font-size:48px;
+    color:#000;
+}
+
+/* Botón Newsletter */
+
+.newsletter{
+    justify-self:end;
+    background:#000;
+    color:#fff;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:bold;
+    font-family:Arial, Helvetica, sans-serif;
+    transition:.3s;
+}
+
+.newsletter:hover{
+    background:#444;
+}
+
+/* Botón hamburguesa */
+
+.btn-squeeze{
+    background:none;
+    border:none;
+    cursor:pointer;
+}
+
+.btn-squeeze span{
+    display:block;
+    width:28px;
+    height:3px;
+    background:#000;
+    margin:6px 0;
+    border-radius:3px;
+}
+
+/* ==========================
+   MEGA MENU
+========================== */
+
+.mega-menu{
+    display:none;
+    position:absolute;
+    top:135px;
+    left:0;
+    width:100%;
+    background:#fff;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    z-index:999;
+}
+
+.mega-menu.show{
+    display:flex;
+    justify-content:space-around;
+}
+
+.mega-menu .col{
+    display:flex;
+    flex-direction:column;
+}
+
+.mega-menu .col h3{
+    margin-bottom:12px;
+}
+
+.mega-menu a{
+    text-decoration:none;
+    color:#000;
+    margin:6px 0;
+    transition:.3s;
+}
+
+.mega-menu a:hover{
+    color:#d60000;
+}
+
+
+
+/*=========================
+ENCABEZADO NUEVO
+==========================*/
+
+.header{
+    width:100%;
+    background:#fff;
+    border-bottom:1px solid #ddd;
+}
+
+/* Barra superior */
+
+.top-bar{
+    height:45px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+    border-bottom:1px solid #ddd;
+    font-size:14px;
+    color:#555;
+}
+
+.top-left{
+    width:20%;
+}
+
+.top-center{
+    width:60%;
+    text-align:center;
+}
+
+.top-right{
+    width:20%;
+    display:flex;
+    justify-content:flex-end;
+    gap:20px;
+}
+
+.top-right a{
+    color:#000;
+    text-decoration:none;
+    font-size:20px;
+}
+
+/* Barra principal */
+
+.main-header{
+
+    display:grid;
+
+    grid-template-columns:70px 120px 1fr 180px;
+
+    align-items:center;
+
+    height:90px;
+
+    padding:0 20px;
+
+}
+
+.logo{
+
+    width:85px;
+
+}
+
+.main-header h1{
+
+    text-align:center;
+
+    font-family:'Black Ops One', cursive;
+
+    font-size:50px;
+
+    margin:0;
+
+}
+
+.newsletter{
+
+    justify-self:end;
+
+    background:#000;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+}
+
+/* Menú */
+
+.btn-squeeze{
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+.btn-squeeze span{
+
+    display:block;
+
+    width:35px;
+
+    height:4px;
+
+    background:#000;
+
+    margin:6px 0;
+
+}
+
+/* Mega menú */
+
+.mega-menu{
+
+    background:#fff;
+
+    border-top:1px solid #ddd;
+
+    border-bottom:1px solid #ddd;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    padding:25px;
+
+}
+
+.col{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.col h3{
+
+    margin-bottom:12px;
+
+}
+
+.col a{
+
+    color:#444;
+
+    text-decoration:none;
+
+    margin-bottom:8px;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
